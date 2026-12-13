@@ -164,6 +164,7 @@ Data period: May 2026 to October 2026
 - **Weekly pattern:** Thursday is the busiest day (137,893 trips per day on average) and Monday is the quietest (105,437 trips per day), about 31% more trips on Thursdays than on Mondays.
 - **Trend:** Monthly trips grew from 4,090,823 in May 2026 to 4,366,078 in October 2026 (+6.7%).
 
+### Daily trips and revenue (May–October 2026)
 ![Daily trips and revenue](screenshots/daily_trips_revenue.png)
 
 ---
